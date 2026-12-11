@@ -327,8 +327,8 @@ See [docs/eval.md](docs/eval.md)
 
 ## ⚖️ License
 
-MoGe code is released under the MIT license, except for DINOv2 code in `moge/model/modules/dinov2` which is released by Meta AI under the Apache 2.0 license. 
-See [LICENSE](LICENSE) for more details.
+- **Code**: Released under the MIT license, except for DINOv2 code in `moge/model/modules/dinov2` which is released by Meta AI under the Apache 2.0 license. See [LICENSE](LICENSE) for more details.
+- **Model Weights**: Released under the [CC BY-NC-SA 4.0](https://creativecommons.org/licenses/by-nc-sa/4.0/) license for non-commercial use only.
 
 
 ## 📜 Citation
