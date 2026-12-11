@@ -1,13 +1,13 @@
 # MoGe: Accurate Monocular Geometry Estimation
 
-MoGe is a powerful model for recovering 3D geometry from monocular open-domain images, including metric point maps, metric depth maps, normal maps and camera FOV. ***Check our websites ([MoGe-1](https://wangrc.site/MoGePage), [MoGe-2](https://wangrc.site/MoGe2Page), [MoGe-3](https://qft-333.github.io/moge3page/)) for videos and interactive results!***
+MoGe is a powerful model for recovering 3D geometry from monocular open-domain images, including metric point maps, metric depth maps, normal maps and camera FOV. ***Check our websites ([MoGe-1](https://wangrc.site/MoGePage), [MoGe-2](https://wangrc.site/MoGe2Page), [MoGe-3](https://microsoft.github.io/MoGe-3/)) for videos and interactive results!***
 
 ## 📖 Publications
 
 ### MoGe-3: Fine-Detail Monocular Geometry Estimation with Self-Guided Sparse Volumetric Refinement
 <div align="center">
   <a href="https://arxiv.org/abs/2607.17967"><img src='https://img.shields.io/badge/arXiv-Paper-red?logo=arxiv&logoColor=white' alt='arXiv'></a>
-  <a href='https://qft-333.github.io/moge3page/'><img src='https://img.shields.io/badge/Project_Page-Website-green?logo=googlechrome&logoColor=white' alt='Project Page'></a>
+  <a href='https://microsoft.github.io/MoGe-3/'><img src='https://img.shields.io/badge/Project_Page-Website-green?logo=googlechrome&logoColor=white' alt='Project Page'></a>
 </div>
 
 https://github.com/user-attachments/assets/50e908f1-dd63-4182-8ad8-788f7b56ef2c
@@ -121,45 +121,45 @@ Our pretrained models are available on the huggingface hub:
   <tbody>
     <tr>
       <td>MoGe-1</td>
-      <td><a href="https://huggingface.co/Ruicheng/moge-vitl" target="_blank"><code>Ruicheng/moge-vitl</code><a></td>
+      <td><a href="https://huggingface.co/microsoft/moge-vitl" target="_blank"><code>microsoft/moge-vitl</code><a></td>
       <td>-</td>
       <td>-</td>
       <td>314M</td>
     </tr>
     <tr>
       <td rowspan="4">MoGe-2</td>
-      <td><a href="https://huggingface.co/Ruicheng/moge-2-vitl" target="_blank"><code>Ruicheng/moge-2-vitl</code></a></td>
+      <td><a href="https://huggingface.co/microsoft/moge-2-vitl" target="_blank"><code>microsoft/moge-2-vitl</code></a></td>
       <td>✅</td>
       <td>-</td>
       <td>326M</td>
     </tr>
     <tr>
-      <td><a href="https://huggingface.co/Ruicheng/moge-2-vitl-normal" target="_blank"><code>Ruicheng/moge-2-vitl-normal</code></a></td>
+      <td><a href="https://huggingface.co/microsoft/moge-2-vitl-normal" target="_blank"><code>microsoft/moge-2-vitl-normal</code></a></td>
       <td>✅</td>
       <td>✅</td>
       <td>331M</td>
     </tr>
     <tr>
-      <td><a href="https://huggingface.co/Ruicheng/moge-2-vitb-normal" target="_blank"><code>Ruicheng/moge-2-vitb-normal</code></a></td>
+      <td><a href="https://huggingface.co/microsoft/moge-2-vitb-normal" target="_blank"><code>microsoft/moge-2-vitb-normal</code></a></td>
       <td>✅</td>
       <td>✅</td>
       <td>104M</td>
     </tr>
     <tr>
-      <td><a href="https://huggingface.co/Ruicheng/moge-2-vits-normal" target="_blank"><code>Ruicheng/moge-2-vits-normal</code></a></td>
+      <td><a href="https://huggingface.co/microsoft/moge-2-vits-normal" target="_blank"><code>microsoft/moge-2-vits-normal</code></a></td>
       <td>✅</td>
       <td>✅</td>
       <td>35M</td>
     </tr>
     <tr>
       <td rowspan="2">MoGe-3</td>
-      <td><a href="https://huggingface.co/Ruicheng/moge-3-vitg" target="_blank"><code>Ruicheng/moge-3-vitg</code></a></td>
+      <td><a href="https://huggingface.co/microsoft/moge-3-vitg" target="_blank"><code>microsoft/moge-3-vitg</code></a></td>
       <td>✅</td>
       <td>✅</td>
       <td>1.25B</td>
     </tr>
     <tr>
-      <td><a href="https://huggingface.co/Ruicheng/moge-3-vitl" target="_blank"><code>Ruicheng/moge-3-vitl</code></a></td>
+      <td><a href="https://huggingface.co/microsoft/moge-3-vitl" target="_blank"><code>microsoft/moge-3-vitl</code></a></td>
       <td>✅</td>
       <td>✅</td>
       <td>370M</td>
