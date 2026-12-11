@@ -185,8 +185,8 @@ from moge.model.v3 import MoGeModel # Let's try MoGe-3
 
 device = torch.device("cuda")
 
-# Load the model
-model = MoGeModel.from_pretrained("PATH_TO_CKPT.pt").to(device)
+# Load the model from huggingface hub (or load from local).
+model = MoGeModel.from_pretrained("microsoft/moge-3-vitl").to(device)
 
 # Read the input image and convert to tensor (3, H, W) with RGB values normalized to [0, 1]
 input_image = cv2.cvtColor(cv2.imread("PATH_TO_IMAGE.jpg"), cv2.COLOR_BGR2RGB)                       
@@ -221,7 +221,7 @@ For more usage details, see the `MoGeModel.infer()` docstring.
 # Using the command line tool
 moge app --version v1
 moge app --version v2
-moge app --version v3 --pretrained PATH_TO_CKPT.pt
+moge app --version v3
 
 # In this repo
 python -m moge.scripts.app  # --share for Gradio public sharing
@@ -238,8 +238,8 @@ Run the script `moge/scripts/infer.py` via the following command:
 # Save the output [maps], [glb] and [ply] files
 moge infer -i IMAGES_FOLDER_OR_IMAGE_PATH --version v2 --o OUTPUT_FOLDER --maps --glb --ply
 
-# MoGe-3 requires an explicit checkpoint and supports sparse refinement
-moge infer -i IMAGES_FOLDER_OR_IMAGE_PATH --version v3 --pretrained PATH_TO_CKPT.pt --refine_steps 3 --o OUTPUT_FOLDER --maps --glb --ply
+# MoGe-3 supports sparse refinement
+moge infer -i IMAGES_FOLDER_OR_IMAGE_PATH --version v3 --refine_steps 3 --o OUTPUT_FOLDER --maps --glb --ply
 
 # Show the result in a window (requires pyglet < 2.0, e.g. pip install pyglet==1.5.29)
 moge infer -i IMAGES_FOLDER_OR_IMAGE_PATH --o OUTPUT_FOLDER --show
@@ -259,8 +259,8 @@ Options:
                               horizontal field of view in degrees. Otherwise,
                               MoGe will estimate it.
   -o, --output PATH           Output folder path
-  --pretrained TEXT           Pretrained model name or path. Optional for v1/v2
-                              and required for v3.
+  --pretrained TEXT           Pretrained model name or path. Defaults to the
+                              default model for the selected version.
   --version [v1|v2|v3]        Model version. Defaults to "v3"
   --device TEXT               Device name (e.g. "cuda", "cuda:0", "cpu").
                               Defaults to "cuda"

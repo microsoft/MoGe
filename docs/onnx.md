@@ -16,13 +16,13 @@ The exported models are in **FP32** precision, with **dynamic input resolution**
   <tbody>
     <tr>
      <td rowspan="3">MoGe-2</td>
-      <td><a href="https://huggingface.co/Ruicheng/moge-2-vitl-normal-onnx" target="_blank"><code>Ruicheng/moge-2-vitl-normal-onnx</code></a></td>
+      <td><a href="https://huggingface.co/microsoft/moge-2-vitl-normal-onnx" target="_blank"><code>microsoft/moge-2-vitl-normal-onnx</code></a></td>
     </tr>
     <tr>
-      <td><a href="https://huggingface.co/Ruicheng/moge-2-vitb-normal-onnx" target="_blank"><code>Ruicheng/moge-2-vitb-normal-onnx</code></a></td>
+      <td><a href="https://huggingface.co/microsoft/moge-2-vitb-normal-onnx" target="_blank"><code>microsoft/moge-2-vitb-normal-onnx</code></a></td>
     </tr>
     <tr>
-      <td><a href="https://huggingface.co/Ruicheng/moge-2-vits-normal-onnx" target="_blank"><code>Ruicheng/moge-2-vits-normal-onnx</code></a></td>
+      <td><a href="https://huggingface.co/microsoft/moge-2-vits-normal-onnx" target="_blank"><code>microsoft/moge-2-vits-normal-onnx</code></a></td>
     </tr>
   </tbody>
 </table>
@@ -37,7 +37,7 @@ import numpy as np
 import torch
 from moge.model.v2 import MoGeModel
 
-PRETRAINED_MODEL = 'Ruicheng/moge-2-vits-normal.pt'
+PRETRAINED_MODEL = 'microsoft/moge-2-vits-normal.pt'
 ONNX_FILE = 'moge-2-vits-normal.onnx'
 
 model = MoGeModel.from_pretrained(PRETRAINED_MODEL)
@@ -71,7 +71,7 @@ class MoGeStatic(MoGeModel):
 
 NUM_TOKENS = 1800
 FIXED_IMAGE_INPUT = torch.rand(1, 3, 518, 518)
-PRETRAINED_MODEL = 'Ruicheng/moge-2-vits-normal.pt'
+PRETRAINED_MODEL = 'microsoft/moge-2-vits-normal.pt'
 ONNX_FILE = 'moge-2-vits-normal.onnx'
 
 model = MoGeStatic.from_pretrained(PRETRAINED_MODEL)

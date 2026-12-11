@@ -24,10 +24,9 @@ class Baseline(MGEBaselineInterface):
         if pretrained_model_name_or_path is None:
             default_pretrained_models = {
                 'v1': 'Ruicheng/moge-vitl',
-                'v2': 'Ruicheng/moge-2-vitl-normal',
+                'v2': 'microsoft/moge-2-vitl-normal',
+                'v3': 'microsoft/moge-3-vitl',
             }
-            if version == 'v3':
-                raise click.UsageError('--pretrained is required when --version is v3.')
             pretrained_model_name_or_path = default_pretrained_models[version]
         self.model = MoGeModel.from_pretrained(pretrained_model_name_or_path).to(device).eval()
         if version == 'v3' and refine_steps > 0 and not hasattr(self.model, 'refiner'):
@@ -43,7 +42,7 @@ class Baseline(MGEBaselineInterface):
     @click.option('--num_tokens', type=int, default=None)
     @click.option('--resolution_level', type=int, default=9)
     @click.option('--refine_steps', type=click.IntRange(min=0), default=3, help='Number of sparse refinement steps for v3. Defaults to 3.')
-    @click.option('--pretrained', 'pretrained_model_name_or_path', type=str, default=None, help='Pretrained model name or path. Optional for v1/v2 and required for v3.')
+    @click.option('--pretrained', 'pretrained_model_name_or_path', type=str, default=None, help='Pretrained model name or path. Defaults to the default model for the selected version.')
     @click.option('--fp16', 'use_fp16', is_flag=True)
     @click.option('--device', type=str, default='cuda:0')
     @click.option('--version', type=click.Choice(['v1', 'v2', 'v3']), default='v1')

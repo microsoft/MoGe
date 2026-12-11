@@ -19,7 +19,7 @@ TEMP_DIR = Path(tempfile.gettempdir(), 'moge')
 
 @click.command(help='Web demo')
 @click.option('--share', is_flag=True, help='Whether to run the app in shared mode.')
-@click.option('--pretrained', 'pretrained_model_name_or_path', default=None, help='Pretrained model name or path. Optional for v1/v2 and required for v3.')
+@click.option('--pretrained', 'pretrained_model_name_or_path', default=None, help='Pretrained model name or path. Defaults to the default model for the selected version.')
 @click.option('--version', 'model_version', type=click.Choice(['v1', 'v2', 'v3']), default='v3', show_default=True, help='The version of the model.')
 @click.option('--fp16/--fp32', 'use_fp16', default=True, help='Whether to use fp16 or fp32 inference.')
 def main(share: bool, pretrained_model_name_or_path: Optional[str], model_version: str, use_fp16: bool):
@@ -58,8 +58,8 @@ def main(share: bool, pretrained_model_name_or_path: Optional[str], model_versio
     if pretrained_model_name_or_path is None:
         default_pretrained_models = {
             'v1': 'Ruicheng/moge-vitl',
-            'v2': 'Ruicheng/moge-2-vitl-normal',
-            'v3': 'Ruicheng/moge-3-vitl'
+            'v2': 'microsoft/moge-2-vitl-normal',
+            'v3': 'microsoft/moge-3-vitl'
         }
         pretrained_model_name_or_path = default_pretrained_models[model_version]
     model = import_model_class_by_version(model_version).from_pretrained(pretrained_model_name_or_path).cuda().eval()
