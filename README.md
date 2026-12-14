@@ -17,7 +17,6 @@ https://github.com/user-attachments/assets/50e908f1-dd63-4182-8ad8-788f7b56ef2c
 <div align="center">
   <a href="https://arxiv.org/abs/2507.02546"><img src='https://img.shields.io/badge/arXiv-Paper-red?logo=arxiv&logoColor=white' alt='arXiv'></a>
   <a href='https://wangrc.site/MoGe2Page/'><img src='https://img.shields.io/badge/Project_Page-Website-green?logo=googlechrome&logoColor=white' alt='Project Page'></a>
-  <a href='https://huggingface.co/spaces/Ruicheng/MoGe-2'><img src='https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Demo_(MoGe_v2)-blue'></a>
 </div>
 
 <details><summary>Video</summary>
@@ -29,7 +28,6 @@ https://github.com/user-attachments/assets/8f9ae680-659d-4f7f-82e2-b9ed9d6b988a
 <div align="center">
   <a href="https://arxiv.org/abs/2410.19115"><img src='https://img.shields.io/badge/arXiv-Paper-red?logo=arxiv&logoColor=white' alt='arXiv'></a>
   <a href='https://wangrc.site/MoGePage/'><img src='https://img.shields.io/badge/Project_Page-Website-green?logo=googlechrome&logoColor=white' alt='Project Page'></a>
-  <a href='https://huggingface.co/spaces/Ruicheng/MoGe'><img src='https://img.shields.io/badge/%F0%9F%A4%97%20Hugging%20Face-Demo_(MoGe_v1)-blue'></a>
 </div>
 
 <details><summary>Overview</summary>
@@ -170,7 +168,8 @@ Our pretrained models are available on the huggingface hub:
 You may import the `MoGeModel` class of the matched version, then load the pretrained weights via `MoGeModel.from_pretrained("HUGGING_FACE_MODEL_REPO_NAME")` with automatic downloading.
 If loading a local checkpoint, replace the model name with the local path.
 
-For ONNX support, please refer to [docs/onnx.md](docs/onnx.md).
+- For ONNX support, please refer to [docs/onnx.md](docs/onnx.md).
+- For online demos, browse community-hosted apps on [Hugging Face Spaces](https://huggingface.co/spaces?search=MoGe) *(third-party; not affiliated with or maintained by Microsoft)*, or run the [Gradio demo](#gradio-demo) locally.
 
 ## 💡 Minimal Code Example 
 
@@ -214,8 +213,9 @@ For more usage details, see the `MoGeModel.infer()` docstring.
 ## 💡 Usage
 
 ### Gradio demo
-> The demo for MoGe-1 is available at our [Hugging Face Space](https://huggingface.co/spaces/Ruicheng/MoGe).
-> The demo for MoGe-2 is available at our [Hugging Face Space](https://huggingface.co/spaces/Ruicheng/MoGe-2).
+
+> [!TIP]
+> Want to try MoGe online without local setup? Discover community-hosted demos on [Hugging Face Spaces](https://huggingface.co/spaces?search=MoGe) *(third-party; not affiliated with or maintained by Microsoft)*.
 
 ```bash
 # Using the command line tool
